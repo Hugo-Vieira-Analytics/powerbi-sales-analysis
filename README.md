@@ -3,7 +3,7 @@
 An interactive **Sales Analysis** dashboard developed in **Power BI** to monitor revenue, customer activity, weekly invoice volume, and the performance of stores and products.
 
 ## Dashboard Visualization
-Sales Analysis Dashboard(dashboard.png)
+![Sales Analysis Dashboard](dashboard.png)
 
 ## Key Metrics (KPIs)
 * **Total Revenue:** €2.18M
@@ -24,4 +24,5 @@ Sales Analysis Dashboard(dashboard.png)
 * **DAX** (Basic measures and aggregations)
 
 ## Dashboard Improvements
-* Standardized the sidebar filters (**Year, Month, Week of the Year, Store**) for a cleaner navigation experience. * Inclusion of a **combination chart (columns + line)** with a secondary axis to track revenue alongside the number of invoices per week.
+* Standardized the sidebar filters (**Year, Month, Week of the Year, Store**) for a cleaner navigation experience.
+* Inclusion of a **combination chart (columns + line)** with a secondary axis to track revenue alongside the number of invoices per week.
